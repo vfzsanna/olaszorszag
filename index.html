@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Olaszország</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .menu {
+            text-align: center;
+            margin: 20px;
+        }
+
+        button {
+            padding: 12px 25px;
+            margin: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            border: none;
+            background-color: #2ecc71;
+            color: white;
+        }
+
+        button:hover {
+            background-color: #27ae60;
+        }
+
+        .content {
+            display: none;
+            padding: 20px;
+            background: white;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 600px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+    </style>
+
+    <script>
+        function toggle(id) {
+            var x = document.getElementById(id);
+            if (x.style.display === "none") {
+                x.style.display = "block";
+            } else {
+                x.style.display = "none";
+            }
+        }
+    </script>
+</head>
+
+<body>
+
+<header>
+    <h1>Olaszország</h1>
+    <p>Kultúra, történelem és művészet</p>
+</header>
+
+<div class="menu">
+    <button onclick="toggle('roma')">Róma</button>
+    <button onclick="toggle('velence')">Velence</button>
+    <button onclick="toggle('firenze')">Firenze</button>
+</div>
+
+<div id="roma" class="content">
+    <h2>Róma</h2>
+    <p>
+        Róma Olaszország fővárosa és az egyik legfontosabb történelmi város a világon.
+        Több mint 2500 éves múltra tekint vissza, és egykor a hatalmas Római Birodalom központja volt.
+    </p>
+    <p>
+        A város legismertebb látványossága a Colosseum, ahol régen gladiátorok harcoltak.
+        Emellett itt található a Forum Romanum, amely az ókori Róma politikai és gazdasági központja volt.
+    </p>
+    <p>
+        Róma a katolikus egyház központja is, hiszen itt van a Vatikán,
+        ahol a pápa él. A város tele van templomokkal, múzeumokkal és híres terekkel.
+    </p>
+    <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5">
+</div>
+
+<div id="velence" class="content">
+    <h2>Velence</h2>
+    <p>
+        Velence egy különleges város Észak-Olaszországban, amely több mint 100 kis szigetre épült.
+        A városban nincsenek autók, helyette csatornák vannak, ahol csónakokkal közlekednek.
+    </p>
+    <p>
+        A legismertebb közlekedési eszköz a gondola, amelyet gondolások irányítanak.
+        Velence híres romantikus hangulatáról, ezért sok pár látogat ide.
+    </p>
+    <p>
+        A város egyik legismertebb eseménye a velencei karnevál,
+        ahol az emberek díszes maszkokat viselnek és ünnepelnek.
+    </p>
+    <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9">
+</div>
+
+<div id="firenze" class="content">
+    <h2>Firenze</h2>
+    <p>
+        Firenze a reneszánsz bölcsője, és Olaszország egyik legszebb városa.
+        Itt születtek a világ legnagyobb művészei, például Leonardo da Vinci és Michelangelo.
+    </p>
+    <p>
+        A város híres a művészetéről és építészetéről.
+        A Dóm (Santa Maria del Fiore) hatalmas kupolája az egyik legismertebb épület.
+    </p>
+    <p>
+        Firenze tele van múzeumokkal és galériákkal,
+        például az Uffizi képtár, ahol világhírű festmények találhatók.
+    </p>
+    <p>
+        A város az Arno folyó partján fekszik, és gyönyörű hidak szelik át,
+        például a híres Ponte Vecchio.
+    </p>
+    <img src="https://www.italia.it/content/dam/tdh/en/interests/toscana/firenze/firenze/media/20210401173629-firenze-toscana-gettyimages-1145040590.jpg">
+</div>
+
+</body>
+</html>
